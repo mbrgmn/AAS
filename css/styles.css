@@ -1,0 +1,474 @@
+/* BEGINNING CSS */
+
+body{
+    margin: 0;
+    font-family: "Heebo", sans-serif;
+    padding-top: 80px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    width: 1440px;
+    max-width: 90%;
+    margin: auto;
+    padding: 0 16px;
+}
+
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* START OF HEADER */
+
+header {
+    background-color: #232351;
+    box-shadow: 0 1px 6px 0 rgba(0,0,0,0.15);
+    height: 80px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+header .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+}
+
+header .logo {
+    display: inline-block;
+    font-size: 27px;
+}
+
+header .logo a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+
+header nav {
+    display: inline-block;   
+}
+
+header nav ul li {
+    display: inline-block;
+}
+
+header nav ul li.menu-icon {
+    display: none;
+}
+
+header nav ul li.menu-icon img {
+    vertical-align: middle;
+    width: 20px;
+    height: auto;
+}
+
+header nav ul li a {
+    color: #FFF;
+    font-size: 15px;
+    letter-spacing: 0.37px;
+    margin-right: 24px;
+    text-decoration: none;
+}
+
+header nav ul li a:hover {
+    color: #FF6769;
+}
+
+header nav ul li:last-of-type a {
+    margin-right: 0;
+}
+/* END OF HEADER */
+
+/* START OF HERO */
+
+section.hero {
+    position: relative;
+}
+
+section.hero img {
+    width: 100%;
+    height: auto;
+}
+
+.hero-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.hero-content .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.hero-content h1 {
+    max-width: 496px;
+    color: #FFF;
+    font-size: 50px;
+    letter-spacing: 1.25px;
+    line-height: 56px;
+    margin-bottom: 16px;
+    margin-top: 0;
+    font-weight: normal;
+}
+
+.hero-content p {
+    max-width: 518px;
+    color: #FFF;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+    line-height: 28px;
+    margin-bottom: 21px;
+    margin-top: 0;
+}
+
+.hero-content button {
+    height: 50px;
+    width: 220px;
+    max-width: 100%;
+    border-radius: 92px;
+    background-color: #FF6769;
+    color: #FFF;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    line-height: 24px;
+    text-align: center;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.hero-content button:hover {
+    color: #FF6769;
+    background-color: #FFF;
+    border: 1px solid #FF6769;
+}
+
+/* END OF HERO */
+
+
+/* START OF CONTENT */
+
+section.content {
+    position: center;
+}
+
+.informacoes-post .container {
+    max-width: 84%;
+    background-color: #F5F5F5;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    padding: 10px 40px;
+    border-radius: 12px;
+}
+
+.informacoes-post .container h2 {
+    font-size: 24px;
+    text-align: center;
+    font-family: 'Poetsen One';
+    font-weight: normal;
+    color: #242424;
+    margin-bottom: 30px;
+}
+
+.informacoes-post .container p {
+    line-height: 26px;
+    font-size: 16px;
+    letter-spacing: 0.15px;
+    color: #353535;
+    text-align: justify;
+}
+
+hr {
+    color: #FF6769;
+    border: none;
+    border-top: 1px solid;
+    width: 90%;
+}
+
+b { 
+    color: #FF6769;
+}
+
+
+.depoimentos .container {
+    max-width: 84%;
+    background-color: #F5F5F5;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    padding: 10px 40px;
+    border-radius: 12px;
+}
+
+.depoimentos .container h2 {
+    font-size: 24px;
+    text-align: center;
+    font-family: 'Poetsen One';
+    font-weight: normal;
+    color: #242424;
+    margin-bottom: 30px;
+
+}
+
+.depoimentos .container p {
+    line-height: 26px;
+    font-size: 16px;
+    letter-spacing: 0.15px;
+    color: #353535;
+    text-align: justify;
+}
+
+.depoimentos .container p#nomes {
+    font-size: 14px;
+    font-style: italic;
+    letter-spacing: 0.2px;
+    color: #353535;
+    text-align: right;
+}
+
+/*** START OF ABOUT PAGE ***/
+
+.sobre {
+    padding: 30px 0;
+    height: 100vh;
+}
+
+.sobre .container {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    max-width: 74%;
+    background-color: #F5F5F5;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    padding: 40px 80px;
+    border-radius: 12px;
+}
+
+#imagem {
+    flex: 1;
+}
+
+#imagem img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.texto-sobre {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+}
+
+.texto-sobre section {
+    text-align: justify;
+    margin-bottom: 12px;
+}
+
+.texto-sobre section ul {
+    list-style: none;
+}
+
+.texto-sobre section h3 {
+    font-size: 22px;
+    font-family: 'Poetsen One';
+    font-weight: normal;
+    color: #242424;
+    letter-spacing: 0.15px;
+}
+
+.text-sobre section p {
+    font-size: 16px;
+    letter-spacing: 0.15px;
+    color: #353535;
+}
+/*** END OF ABOUT PAGE ***/
+
+/* START OF ADOPT PAGE */
+
+section#adote  {
+    flex: 1;
+    margin-top: 40px;
+}
+section#adote h2 {
+    font-family: 'Poetsen One';
+    font-weight: normal;
+    color: #242424;
+    letter-spacing: 0.15px;
+    text-align: center;
+}
+/* END OF ADOPT PAGE*/ 
+/* END OF CONTENT */
+
+/* START OF CONTACT */
+::after,
+::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.formulario .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+
+.form_box {
+    display: flex;
+    flex-direction: column;
+    background-color: #EEEEEE;
+    border-radius: 8px;
+    width: 700px;
+}
+
+.form_box .title {
+    padding: 24px 32px;
+    font-size: 28px;
+    font-family: 'Poetsen One';
+    font-weight: normal;
+    color: #242424;
+    border-bottom: thin solid #FFF;
+}
+
+.form_box form {
+    display: flex;
+    align-items: start;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+.form_box input,
+.form_box textarea {
+    width: 100%;
+    height: 38px;
+    border-radius: 8px;
+    border: thin solid #EEEEEE;
+    padding-left: 16px;
+    margin-bottom: 16px;
+    font-size: 16px;
+    font-family: 'Heebo', sans-serif;
+}
+
+
+.form_box textarea {
+    width: 100%;
+    height: 110px;
+    padding: 16px;
+}
+
+.form_box button {
+    height: 50px;
+    width: 220px;
+    max-width: 100%;
+    border-radius: 92px;
+    background-color: #FF6769;
+    color: #FFF;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    line-height: 24px;
+    text-align: center;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.form_box button:hover {
+    color: #FF6769;
+    background-color: #FFF;
+    border: 1px solid #FF6769;
+}
+/* END OF CONTACT */
+
+
+/* START OF FOOTER */
+
+footer {
+    padding: 0px 0;
+    background-color: #232351;
+    position: sticky;
+}
+
+footer .container {
+    max-width: 955px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+footer ul {
+    list-style: none;
+
+}
+
+
+footer ul li a {
+    color: #FFF;
+    font-size: 16px;
+    letter-spacing: 0.4px;
+    line-height: 22px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    text-decoration: none;
+    display: block;
+}
+
+
+footer ul li a:hover {
+    color: #FF6769;
+    
+}
+
+footer ul .social-icons {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+footer ul li.list-title {
+    font-weight: bold;
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #FFF;
+}
+
+footer .copyright-text {
+    color: #FFF;
+    background-color: #232351;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    letter-spacing: 0.4px;
+    line-height: 22px;
+}
+
+/* END OF FOOTER */
+
